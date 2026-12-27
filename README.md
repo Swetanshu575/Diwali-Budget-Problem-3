@@ -1,13 +1,14 @@
-# Bharat Bazaar – Problem 3
-## Production Design and Day-9 Incident Review
+# Diwali Budget: a RAG system design and incident review
+
+Built for the Bharat Bazaar hackathon, Problem 3.
 
 This project presents a production design for Bharat Bazaar with **1 crore documents**, **10 crore embeddings**, and a monthly budget of **₹40 lakh**. It also describes the response plan for two incidents that occur on Day 9.
 
-This is a design report rather than an application implementation. The repository includes `generate_problem3_pdf.py` to generate a four-page PDF report.
+This is a written design with no application code. The numbers are planning estimates.
 
 ## Part A: Production Design
 
-![System Architecture Flowchart](architecture_flowchart.png)
+![System Architecture Flowchart](docs/architecture.png)
 
 ### 1. Query Routing
 
